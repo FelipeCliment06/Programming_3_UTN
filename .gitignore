@@ -1,0 +1,20 @@
+# Compiled
+*.class
+out/
+
+# Maven
+target/
+*.jar
+*.war
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Spring Boot
+HELP.md
+
+# Windows reserved filenames
+nul
+con
+prn
